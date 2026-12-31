@@ -1,4 +1,6 @@
-MULTISESSION PRIVACY POLICY
+---
+title: MultiSession Privacy Policy
+---MULTISESSION PRIVACY POLICY
 
 Developer: IvriAnochi
 Contact: baruchhorowitzj@gmail.com
